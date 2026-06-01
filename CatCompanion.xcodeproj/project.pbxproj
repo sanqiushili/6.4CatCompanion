@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		ADA7E0392FCD617F0064D5EE /* RiveRuntime in Frameworks */ = {isa = PBXBuildFile; productRef = ADA7E0382FCD617F0064D5EE /* RiveRuntime */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		CC0000010000000000000003 /* CatCompanion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CatCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				ADA7E0392FCD617F0064D5EE /* RiveRuntime in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 			);
 			name = CatCompanion;
 			packageProductDependencies = (
+				ADA7E0382FCD617F0064D5EE /* RiveRuntime */,
 			);
 			productName = CatCompanion;
 			productReference = CC0000010000000000000003 /* CatCompanion.app */;
@@ -108,6 +114,7 @@
 			mainGroup = CC0000010000000000000008;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
+				ADA7E0372FCD617F0064D5EE /* XCRemoteSwiftPackageReference "rive-ios" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = CC0000010000000000000009 /* Products */;
@@ -333,6 +340,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		ADA7E0372FCD617F0064D5EE /* XCRemoteSwiftPackageReference "rive-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/rive-app/rive-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.20.5;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		ADA7E0382FCD617F0064D5EE /* RiveRuntime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ADA7E0372FCD617F0064D5EE /* XCRemoteSwiftPackageReference "rive-ios" */;
+			productName = RiveRuntime;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = CC0000010000000000000013 /* Project object */;
 }
